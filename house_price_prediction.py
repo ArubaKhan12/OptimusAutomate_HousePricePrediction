@@ -2,7 +2,7 @@
 =============================================================
   OptimusAutomate Internship – Task 2
   House Price Prediction
-  Author : Aruba (Reg# 23-CS-4, UET Lahore)
+  Author : Aruba (Reg# 23-CS-4, UET Taxila)
 =============================================================
 """
 
